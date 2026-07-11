@@ -53,7 +53,7 @@ header {
   height: 72px;
   display: flex;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: space-between;
   padding: 0 40px;
   background: rgba(251, 247, 242, 0.92);
   backdrop-filter: blur(6px);
@@ -64,6 +64,18 @@ header {
 
 header.scrolled {
   border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  border: 1.5px solid var(--dark);
+  border-radius: 30px;
+  padding: 6px 18px;
 }
 
 nav ul {
